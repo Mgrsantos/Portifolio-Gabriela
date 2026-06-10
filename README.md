@@ -3,7 +3,7 @@
 
 Portfólio pessoal desenvolvido em HTML, CSS e JavaScript, apresentando minha trajetória como desenvolvedora frontend, minhas habilidades, projetos e certificações.
 
-🔗 [Acesse o portfólio]([https://mgrsantos.github.io/portifolio-gabriela](https://portifolio-gabriela-ffce.vercel.app/))
+🔗 [Acesse o portfólio]([https://mgrsantos.github.io/portifolio-gabriela](https://portifolio-gabriela-ffce.vercel.app/)
 
 ---
 
